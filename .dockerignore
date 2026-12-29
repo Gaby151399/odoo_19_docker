@@ -1,0 +1,6 @@
+.env
+.git
+config/
+backups/
+custom-addons/
+
